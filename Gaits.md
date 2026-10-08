@@ -6,4 +6,5 @@ The Godot docs cover all the functions, and are more up to date.
 ### Available Gaits
 
 * _hop_away_postgait(direction: int = 1)
+
 `This gait will make the character hop away, and is represented with a direction similar to how Input.get_axis() functions.`
